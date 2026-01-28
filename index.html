@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Endless TX Puzzle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/endless-logo.png" alt="Endless Logo" class="logo">
+    <h1>Endless TX Puzzle</h1>
+    <p>Solve the transaction failures, learn Endless best practices!</p>
+  </header>
+
+  <main>
+    <section class="level-info">
+      <h2 id="level-title">Level 1: Gas Challenge</h2>
+      <p id="level-desc">Your transaction failed due to low gas. Choose the correct fix:</p>
+    </section>
+
+    <section class="choices">
+      <button class="choice" onclick="checkAnswer(this, false)">Do nothing</button>
+      <button class="choice" onclick="checkAnswer(this, true)">Increase gas limit</button>
+      <button class="choice" onclick="checkAnswer(this, false)">Change tx type</button>
+    </section>
+
+    <section class="feedback hidden" id="feedback">
+      <h3 id="feedback-title"></h3>
+      <p id="feedback-text"></p>
+      <button onclick="nextLevel()">Next Level</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Made by Sa1 — Endless Dev Puzzle</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
